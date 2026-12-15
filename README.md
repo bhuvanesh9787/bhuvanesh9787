@@ -19,15 +19,7 @@
 
 ## 👨‍💻 About Me
 
-I am Bhuvanesh K S, a third-year B.Tech Computer Science Engineering student specializing in Information Technology at SRMIST, Ramapuram.
-
-I am passionate about software development, exploring new technologies, and improving my problem-solving skills. I enjoy learning new things and continuously developing my technical knowledge.
-
-- 🎓 Pursuing B.Tech in Computer Science Engineering (IT).
-- 🌱 Currently learning Python, Java, SQL and Web Technologies.
-- 💡 Interested in Software Development and Problem Solving.
-- 🚀 Continuously improving through learning and practice.
-- 🎯 Goal: To become a skilled software developer.
+I am Bhuvanesh K S, a third-year B.Tech Computer Science Engineering student specializing in Information Technology at SRMIST, Ramapuram. Passionate about software development and emerging technologies, I enjoy solving problems, exploring new concepts, and building my technical skills. I am continuously learning Python, Java, SQL, and Web Technologies, with a strong ambition to grow as a software developer and create meaningful real-world solutions.
 
 ---
 
@@ -64,7 +56,7 @@ I am passionate about software development, exploring new technologies, and impr
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 
-**Tools**
+**Tools & Platforms**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
@@ -83,10 +75,12 @@ I am passionate about software development, exploring new technologies, and impr
 
 ## 📫 How to Reach Me
 
-- 📧 Email: [bhuvaneshkakurusuresh@gmail.com](mailto:bhuvaneshkakurusuresh@gmail.com)
-- 💼 LinkedIn: [Bhuvanesh K S](https://www.linkedin.com/in/bhuvanesh-k-s-4a41ba322/)
-- 🏆 LeetCode: [bhuvanesh_k_s](https://leetcode.com/u/bhuvanesh_k_s/)
-- 🐙 GitHub: [bhuvanesh9787](https://github.com/bhuvanesh9787)
+<p align="left">
+  📧 <b>Email:</b> <a href="mailto:bhuvaneshkakurusuresh@gmail.com">bhuvaneshkakurusuresh@gmail.com</a><br/>
+  💼 <b>LinkedIn:</b> <a href="https://www.linkedin.com/in/bhuvanesh-k-s-4a41ba322/">Bhuvanesh K S</a><br/>
+  🏆 <b>LeetCode:</b> <a href="https://leetcode.com/u/bhuvanesh_k_s/">bhuvanesh_k_s</a><br/>
+  🐙 <b>GitHub:</b> <a href="https://github.com/bhuvanesh9787">bhuvanesh9787</a>
+</p>
 
 ---
 
