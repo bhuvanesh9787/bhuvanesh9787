@@ -75,13 +75,11 @@ I am Bhuvanesh K S, a third-year B.Tech Computer Science Engineering student spe
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 Most Used Languages
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bhuvanesh9787&show_icons=true&theme=tokyonight" height="200" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhuvanesh9787&layout=compact&theme=tokyonight" height="200" />
 </p>
-
 ---
 
 ## 🏆 Coding Profiles
