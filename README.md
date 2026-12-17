@@ -1,6 +1,6 @@
 
 <h1 align="center">Hi 👋, I'm Bhuvanesh K S</h1>
-<h3 align="center">B.Tech CSE (IT) Student | Aspiring Software Developer | Problem Solver</h3>
+<h3 align="center">B.Tech Information Technology(IT) Student | Aspiring Software Developer | Problem Solver</h3>
 
 <p align="center">
   <a href="https://github.com/bhuvanesh9787">
